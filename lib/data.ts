@@ -177,7 +177,7 @@ export const sweetTreats = [
     list: ["Mini Chocolate Chips", "Mini M&Ms", "Heath Pieces", "Crushed Oreos", "Mini Marshmallows"],
   },
   {
-    name: "Tiny Toons",
+    name: "Tiny Tunes",
     price: "$5",
     unit: "",
     blurb: "Big cookies. Big smiles.",
@@ -217,7 +217,7 @@ export const fallMenu: {
   },
   treats: [
     { name: "Apple Tracks", note: "Green apple edition" },
-    { name: "Tiny Toons", note: "Pumpkin White Chocolate Chip" },
+    { name: "Tiny Tunes", note: "Pumpkin White Chocolate Chip" },
   ],
 };
 

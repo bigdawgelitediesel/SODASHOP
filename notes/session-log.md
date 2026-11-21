@@ -115,3 +115,4 @@ Open items for Jacob:
 - Upgraded Next.js 16.4.2 to 16.4.6 (security fix flagged by the build). npm audit: 0 vulnerabilities. All pages checked at phone and desktop sizes.
 - Added site icons from the jukebox logo: app/favicon.ico (16-64px), app/icon.png (192px), app/apple-icon.png (180px, cream background). Removed app/icon.webp (Next.js ignores .webp icons, so the site had none).
 - Friday Nov 20 pop-up now ends at 4:00 PM MST.
+- Renamed "Tiny Toons" cookies to "Tiny Tunes" everywhere (Sweet Treats card, Fall Seasonal treats, home page Sweet Treats intro).
