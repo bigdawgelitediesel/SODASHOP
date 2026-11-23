@@ -116,3 +116,4 @@ Open items for Jacob:
 - Added site icons from the jukebox logo: app/favicon.ico (16-64px), app/icon.png (192px), app/apple-icon.png (180px, cream background). Removed app/icon.webp (Next.js ignores .webp icons, so the site had none).
 - Friday Nov 20 pop-up now ends at 4:00 PM MST.
 - Renamed "Tiny Toons" cookies to "Tiny Tunes" everywhere (Sweet Treats card, Fall Seasonal treats, home page Sweet Treats intro).
+- Tour updated to Nov 23 to Nov 29: only stop is Oyate Health Center Tue Nov 24, 7 AM to 2 PM; Thanksgiving Thu marked closed; other days off. Old poster removed.
