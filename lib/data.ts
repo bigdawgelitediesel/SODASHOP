@@ -267,7 +267,7 @@ export const tourWeek = {
     { day: "Thursday", date: "Nov 26", title: "Happy Thanksgiving!", off: true, badge: "Closed" },
     { day: "Friday", date: "Nov 27", title: "Jukebox off", off: true },
     { day: "Saturday", date: "Nov 28", title: "Jukebox off", off: true },
-    { day: "Sunday", date: "Nov 29", title: "Jukebox off", off: true },
+    { day: "Sunday", date: "Nov 29", title: "Resting between sets", off: true, note: "Hidden Hits with Kristina's Sweet Delights. Drops at 5:00, 6:00, and 7:00 PM." },
   ] as TourStop[],
 };
 
