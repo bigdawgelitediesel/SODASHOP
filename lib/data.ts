@@ -259,12 +259,12 @@ export type TourStop = {
 
 export const tourWeek = {
   range: "November 30 to December 6, 2026",
-  poster: null as string | null, // this week's poster image in public/menus; null hides it
+  poster: "/menus/tour-2026-11-30.webp" as string | null, // this week's poster image in public/menus; null hides it
   stops: [
     { day: "Monday", date: "Nov 30", title: "Jukebox rehearsing for the upcoming tour", off: true },
     { day: "Tuesday", date: "Dec 1", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
     { day: "Wednesday", date: "Dec 2", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "9:00 AM to 4:00 PM" },
-    { day: "Thursday", date: "Dec 3", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "10:00 AM to 3:00 PM" },
+    { day: "Thursday", date: "Dec 3", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "10:00 AM to 3:00 PM", holiday: { label: "🥤 Jukey Sticker Day", emoji: "🥤", mascot: true, bg: "#fff1bd" } },
     { day: "Friday", date: "Dec 4", title: "Black Hawk Elementary", address: "7108 Seeaire St, Black Hawk, SD 57718", time: "10:45 AM to 1:00 PM" },
     { day: "Saturday", date: "Dec 5", title: "Zion Lutheran School", address: "4550 Mt Rushmore Rd, Rapid City, SD 57701", time: "7:00 AM to 1:00 PM" },
     { day: "Sunday", date: "Dec 6", title: "Resting between sets", off: true, note: "Hidden Hits with Almost Home Pet Resort. Drops at 5:00, 6:00, and 7:00 PM." },
