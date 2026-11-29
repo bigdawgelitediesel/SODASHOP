@@ -118,3 +118,4 @@ Open items for Jacob:
 - Renamed "Tiny Toons" cookies to "Tiny Tunes" everywhere (Sweet Treats card, Fall Seasonal treats, home page Sweet Treats intro).
 - Tour updated to Nov 23 to Nov 29: only stop is Oyate Health Center Tue Nov 24, 7 AM to 2 PM; Thanksgiving Thu marked closed; other days off. Old poster removed.
 - Sun Nov 29: Hidden Hits with Kristina's Sweet Delights (5, 6, 7 PM).
+- Tour updated to Nov 30 to Dec 6 (Oyate Tue, Founders Wed/Thu, Black Hawk Elementary Fri, Zion Lutheran School Sat, Hidden Hits with Almost Home Pet Resort Sun).
