@@ -182,7 +182,7 @@ export const sweetTreats = [
     unit: "",
     blurb: "Big cookies. Big smiles.",
     listLabel: "Flavors",
-    list: ["Chocolate Chip", "White Chocolate Chip Pumpkin"],
+    list: ["Chocolate Chip", "Chocolate Peppermint"],
     maker: { name: "Sugar & Soul Home Bakery", facebook: "https://www.facebook.com/share/1C81hzTDyT/", logo: "/img/sugar-and-soul-logo.webp" },
   },
 ];
@@ -217,7 +217,7 @@ export const fallMenu: {
   },
   treats: [
     { name: "Apple Tracks", note: "Green apple edition" },
-    { name: "Tiny Tunes", note: "Pumpkin White Chocolate Chip" },
+    { name: "Tiny Tunes", note: "Chocolate Peppermint" },
   ],
 };
 

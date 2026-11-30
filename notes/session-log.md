@@ -120,3 +120,4 @@ Open items for Jacob:
 - Sun Nov 29: Hidden Hits with Kristina's Sweet Delights (5, 6, 7 PM).
 - Tour updated to Nov 30 to Dec 6 (Oyate Tue, Founders Wed/Thu, Black Hawk Elementary Fri, Zion Lutheran School Sat, Hidden Hits with Almost Home Pet Resort Sun).
 - Added the Nov 30 to Dec 6 poster (`tour-2026-11-30.webp`); Thu Dec 3 tagged Jukey Sticker Day to match it.
+- Tiny Tunes seasonal flavor now Chocolate Peppermint (Sweet Treats card and Fall Seasonal treats).
