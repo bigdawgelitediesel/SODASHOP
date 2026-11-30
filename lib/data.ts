@@ -187,19 +187,20 @@ export const sweetTreats = [
   },
 ];
 
-export const fallMenu: {
+// The seasonal menu section on /menu. Swap the contents when the season changes.
+export const seasonalMenu: {
   season: string;
   dates: string;
   drinks: { tag: string; name: string; mix: string; photo?: string }[];
   warmUps: { title: string; sizes: { size: string; price: string }[]; items: { name: string; mix: string }[] };
-  treats: { name: string; note: string }[];
+  treats: { name: string; note?: string }[];
 } = {
-  season: "Fall Seasonal Menu",
-  dates: "October through December 2026",
+  season: "Winter Seasonal Menu",
+  dates: "December 1, 2026 through March 1, 2027",
   drinks: [
-    { tag: "Classic Hit", name: "Spice Up Your Life", mix: "Dr Pepper + Cinnamon Vanilla + Pumpkin Spice + Cream", photo: "/img/spice-up-your-life-cutout.webp" },
-    { tag: "Cool Rhythm", name: "Apple Bottom Sips", mix: "Water + Green Apple + Raspberry + Mango Puree + Vanilla Cream", photo: "/img/apple-bottom-sips-cutout.webp" },
-    { tag: "High Note", name: "Oops! I Bit It Again", mix: "Ultra White Monster + Sprite + Mountain Dew + Green Apple + Watermelon + Fresh Lime", photo: "/img/oops-i-bit-it-again-cutout.webp" },
+    { tag: "Classic Hit", name: "Jingle Berry Rock", mix: "Coke + Orange + Cranberry + Raspberry" },
+    { tag: "Cool Rhythm", name: "Peach on Earth", mix: "Water + Peach Puree + Cinnamon Vanilla + Cream" },
+    { tag: "High Note", name: "Livin' La Vida Mango", mix: "Ultra White Monster + Sprite + Mango + Watermelon + Coconut" },
   ],
   warmUps: {
     title: "Warm Ups / Hot Chocolates",
@@ -216,10 +217,12 @@ export const fallMenu: {
     ],
   },
   treats: [
-    { name: "Apple Tracks", note: "Green apple edition" },
+    { name: "Apple Tracks" },
+    { name: "Cake Pops" },
     { name: "Tiny Tunes", note: "Chocolate Peppermint" },
   ],
 };
+
 
 export const eventTiers = [
   { name: "Small Party", price: "$300", guests: "50 guests", drinks: "50 drinks (24 oz)", hours: "2 hours", menu: "Classic Hits / Cool Rhythms menu", featured: false },

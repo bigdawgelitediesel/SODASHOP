@@ -7,7 +7,7 @@ This repo is the website for The Jukebox Soda Shop, a family-owned mobile dirty-
 
 ## Where things live
 
-- `lib/data.ts` is the single source of truth for ALL content: drinks, prices, add-ins, Backstage Pass, Sweet Treats, Fall Seasonal, event packages, tour dates, store products, phone, email, socials. Most requests ("change a price", "add a drink", "update this week's tour dates") are edits to this file only.
+- `lib/data.ts` is the single source of truth for ALL content: drinks, prices, add-ins, Backstage Pass, Sweet Treats, the seasonal menu, event packages, tour dates, store products, phone, email, socials. Most requests ("change a price", "add a drink", "update this week's tour dates") are edits to this file only.
 - `app/<route>/page.tsx` are the pages: `/` (home), `/menu`, `/tour`, `/events`, `/hidden-hits`, `/store`, `/about`, `/contact`.
 - `components/` holds Nav, Footer, Socials, ContactForm, and shared UI (PageHero, MenuCard, DrinkRow).
 - `app/globals.css` has the color tokens and the retro `.card` / `.btn` / `.pill` styles. Keep custom classes inside `@layer components` so Tailwind utilities can override them.
@@ -24,7 +24,7 @@ This repo is the website for The Jukebox Soda Shop, a family-owned mobile dirty-
 
 **Change prices:** `pricing`, `kidsPrice`, `caffeineShot`, `syrupAddIns.price`, `extraAddIns.price`, `eventTiers`, `eventAddOns`, `eventTerms`.
 
-**Swap the seasonal menu:** edit `fallMenu` (rename it if the season changes and update `app/menu/page.tsx` where it is used).
+**Swap the seasonal menu:** edit `seasonalMenu` in `lib/data.ts` (season name, dates, 3 drinks, warm ups, treats), update the `jump` label in `app/menu/page.tsx`, and replace the printable PNG in `public/menus/`.
 
 **Store:** products link to the existing Squarespace checkout (`site.originalStore` + product slug). The site does not take payments itself.
 

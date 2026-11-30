@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   classicHitGroups, highNotes, coolRhythms, kidsBop, sizes, pricing, kidsPrice, caffeineShot,
-  syrupAddIns, extraAddIns, backstage, sweetTreats, fallMenu, sugarFreeNote,
+  syrupAddIns, extraAddIns, backstage, sweetTreats, seasonalMenu, sugarFreeNote,
 } from "@/lib/data";
 import { PageHero, SectionTitle, MenuCard, DrinkRow, Star } from "@/components/ui";
 import { FacebookIcon } from "@/components/Socials";
@@ -24,7 +24,7 @@ const jump = [
   { href: "#add-ins", label: "Add-Ins" },
   { href: "#backstage", label: "Backstage Pass" },
   { href: "#sweet-treats", label: "Sweet Treats" },
-  { href: "#fall", label: "Fall Seasonal" },
+  { href: "#seasonal", label: "Winter Seasonal" },
 ];
 
 export default function MenuPage() {
@@ -194,16 +194,16 @@ export default function MenuPage() {
         <p className="text-center text-ink/60 text-sm mt-6">All prices are subject to tax.</p>
       </section>
 
-      {/* FALL SEASONAL */}
-      <section id="fall" className="scroll-mt-36 bg-red text-white border-y-4 border-ink">
+      {/* SEASONAL MENU */}
+      <section id="seasonal" className="scroll-mt-36 bg-red text-white border-y-4 border-ink">
         <div className="mx-auto max-w-6xl px-4 py-16">
           <div className="text-center">
             <p className="font-script text-2xl text-yellow">Sips of the season</p>
-            <h2 className="font-display text-3xl md:text-5xl mt-1">{fallMenu.season}</h2>
-            <p className="mt-2 text-white/85">{fallMenu.dates}. Prices vary by size.</p>
+            <h2 className="font-display text-3xl md:text-5xl mt-1">{seasonalMenu.season}</h2>
+            <p className="mt-2 text-white/85">{seasonalMenu.dates}. Prices vary by size.</p>
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {fallMenu.drinks.map((d) => (
+            {seasonalMenu.drinks.map((d) => (
               <div key={d.name} className="bg-cream text-ink rounded-2xl border-3 border-ink p-6 shadow-[6px_6px_0_#16213a]">
                 <div className="flex items-start gap-4">
                   <div className="flex-1">
@@ -221,15 +221,15 @@ export default function MenuPage() {
           </div>
           <div className="mt-8 bg-ink rounded-2xl border-3 border-yellow p-6">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h3 className="font-script text-3xl text-yellow">{fallMenu.warmUps.title}</h3>
+              <h3 className="font-script text-3xl text-yellow">{seasonalMenu.warmUps.title}</h3>
               <div className="flex flex-wrap gap-2">
-                {fallMenu.warmUps.sizes.map((z) => (
+                {seasonalMenu.warmUps.sizes.map((z) => (
                   <span key={z.size} className="pill bg-yellow text-ink">{z.size} · {z.price}</span>
                 ))}
               </div>
             </div>
             <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {fallMenu.warmUps.items.map((w) => (
+              {seasonalMenu.warmUps.items.map((w) => (
                 <li key={w.name}>
                   <p className="font-display text-lg text-cream">{w.name}</p>
                   <p className="text-cream/75 text-sm">{w.mix}</p>
@@ -238,8 +238,8 @@ export default function MenuPage() {
             </ul>
           </div>
           <div className="mt-6 flex flex-wrap gap-3 justify-center">
-            {fallMenu.treats.map((t) => (
-              <span key={t.name} className="bg-cream text-ink border-2 border-ink rounded-full px-4 py-2 font-display">{t.name} <span className="font-body text-ink/70">{t.note}</span></span>
+            {seasonalMenu.treats.map((t) => (
+              <span key={t.name} className="bg-cream text-ink border-2 border-ink rounded-full px-4 py-2 font-display">{t.name}{t.note && <span className="font-body text-ink/70"> {t.note}</span>}</span>
             ))}
           </div>
         </div>
@@ -252,7 +252,7 @@ export default function MenuPage() {
             ["/menus/menu-main.png", "Main Menu"],
             ["/menus/menu-backstage.png", "Backstage Pass"],
             ["/menus/menu-sweets.png", "Sweet Treats"],
-            ["/menus/menu-fall.png", "Fall Seasonal"],
+            ["/menus/menu-winter.png", "Winter Seasonal"],
           ].map(([href, label]) => (
             <a key={href} href={href} target="_blank" rel="noopener" className="font-display text-sm px-4 py-2 rounded-full bg-white border-2 border-ink hover:bg-yellow transition">{label} (PNG)</a>
           ))}
