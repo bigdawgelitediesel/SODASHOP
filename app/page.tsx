@@ -53,6 +53,7 @@ export default function Home() {
             <Link href="/tour" className="btn btn-red">This Week&apos;s Tour Dates</Link>
             <Link href="/events" className="btn btn-white">Book an Event</Link>
             <Link href="/hidden-hits" className="btn btn-teal">Hidden Hits</Link>
+            <Link href="/menu#seasonal" className="btn bg-cream text-red">❄️ Winter Seasonal</Link>
           </div>
         </div>
       </section>

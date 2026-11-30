@@ -122,3 +122,4 @@ Open items for Jacob:
 - Added the Nov 30 to Dec 6 poster (`tour-2026-11-30.webp`); Thu Dec 3 tagged Jukey Sticker Day to match it.
 - Tiny Tunes seasonal flavor now Chocolate Peppermint (Sweet Treats card and Fall Seasonal treats).
 - Winter Seasonal Menu (Dec 1, 2026 to Mar 1, 2027) replaces the fall menu: Jingle Berry Rock, Peach on Earth, Livin' La Vida Mango; same warm ups and prices; treats Apple Tracks, Cake Pops, Tiny Tunes (Chocolate Peppermint). `fallMenu` renamed `seasonalMenu`, section id #seasonal, printable PNG now menu-winter.png. Fall drink photos no longer shown.
+- Home hero: added a "❄️ Winter Seasonal" button linking to /menu#seasonal (ships with the winter menu at midnight Dec 1).
