@@ -315,7 +315,7 @@ export const announcement: Announcement | null = {
 export const charityDrive: { title: string; partner: string; blurb: string; link: string; button: string; image: string; endsLabel: string; ends: string } | null = {
   title: "Fill Me Up Before You Go\u2011Go", // non-breaking hyphen keeps "Go-Go" together
   partner: "Lean on Me x Rapid City Area Schools",
-  blurb: "Lean on Me is the heart behind The Jukebox Soda Shop. Our drive with Rapid City Area Schools is happening right now, and every gift helps fill it up.",
+  blurb: "Lean on Me is the heart behind The Jukebox Soda Shop. Our drive with Rapid City Area Schools is raising support for the food pantry, and every gift helps fill it up.",
   link: "https://square.link/u/gy5U1zcN?src=sheet",
   button: "Give to the drive",
   image: "/img/fill-me-up-drive.webp",
