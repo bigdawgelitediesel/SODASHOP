@@ -123,3 +123,4 @@ Open items for Jacob:
 - Tiny Tunes seasonal flavor now Chocolate Peppermint (Sweet Treats card and Fall Seasonal treats).
 - Winter Seasonal Menu (Dec 1, 2026 to Mar 1, 2027) replaces the fall menu: Jingle Berry Rock, Peach on Earth, Livin' La Vida Mango; same warm ups and prices; treats Apple Tracks, Cake Pops, Tiny Tunes (Chocolate Peppermint). `fallMenu` renamed `seasonalMenu`, section id #seasonal, printable PNG now menu-winter.png. Fall drink photos no longer shown.
 - Home hero: added a "❄️ Winter Seasonal" button linking to /menu#seasonal (ships with the winter menu at midnight Dec 1).
+- Home page: added the "Fill Me Up Before You Go-Go" charity drive section (Lean on Me x Rapid City Area Schools) under the tour strip, with the drive graphic and a "Give to the drive" button to the Square donation link (`charityDrive` in lib/data.ts).

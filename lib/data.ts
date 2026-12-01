@@ -310,3 +310,13 @@ export const announcement: Announcement | null = {
   link: { href: "/tour", label: "See this week's tour" },
   expires: "2026-11-20T23:00:00Z", // 4:00 PM Friday, Nov 20 in Rapid City (MST)
 };
+
+// Charity drive shown on the home page under the tour strip. Set to null to hide it.
+export const charityDrive: { title: string; partner: string; blurb: string; link: string; button: string; image: string } | null = {
+  title: "Fill Me Up Before You Go\u2011Go", // non-breaking hyphen keeps "Go-Go" together
+  partner: "Lean on Me x Rapid City Area Schools",
+  blurb: "Lean on Me is the heart behind The Jukebox Soda Shop. Our drive with Rapid City Area Schools is happening right now, and every gift helps fill it up.",
+  link: "https://square.link/u/gy5U1zcN?src=sheet",
+  button: "Give to the drive",
+  image: "/img/fill-me-up-drive.webp",
+};

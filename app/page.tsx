@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { classicHits, highNotes, coolRhythms, tourWeek, sweetTreats, eventTiers, products, site } from "@/lib/data";
+import { classicHits, highNotes, coolRhythms, tourWeek, sweetTreats, eventTiers, products, site, charityDrive } from "@/lib/data";
 import { SectionTitle, Star } from "@/components/ui";
 import { Socials } from "@/components/Socials";
 
@@ -76,6 +76,24 @@ export default function Home() {
           <Link href="/tour" className="font-display text-ink underline underline-offset-4 shrink-0">Full schedule</Link>
         </div>
       </section>
+
+      {/* CHARITY DRIVE */}
+      {charityDrive && (
+        <section className="mx-auto max-w-6xl px-4 pt-16">
+          <div className="card overflow-hidden grid md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-center">
+            <a href={charityDrive.link} target="_blank" rel="noopener" className="block border-b-3 md:border-b-0 md:border-r-3 border-ink">
+              <Image src={charityDrive.image} alt={`${charityDrive.title}: ${charityDrive.partner}`} width={800} height={800} className="w-full h-auto" />
+            </a>
+            <div className="p-6 md:p-10 text-center md:text-left">
+              <span className="pill bg-red text-white">Happening now</span>
+              <h2 className="font-display text-3xl md:text-5xl text-ink mt-3 leading-tight">{charityDrive.title}</h2>
+              <p className="font-script text-xl md:text-2xl text-teal-2 mt-2">{charityDrive.partner}</p>
+              <p className="text-ink/75 text-lg mt-4">{charityDrive.blurb}</p>
+              <a href={charityDrive.link} target="_blank" rel="noopener" className="btn btn-red mt-6">{charityDrive.button} ♥</a>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* CATEGORIES */}
       <section className="mx-auto max-w-6xl px-4 py-20">
