@@ -126,3 +126,4 @@ Open items for Jacob:
 - Home page: added the "Fill Me Up Before You Go-Go" charity drive section (Lean on Me x Rapid City Area Schools) under the tour strip, with the drive graphic and a "Give to the drive" button to the Square donation link (`charityDrive` in lib/data.ts).
 - Charity drive section now shows "Runs through December 31" and hides itself after 11:59 PM Dec 31 MST (`components/HideAfter.tsx`, `charityDrive.ends`).
 - Charity drive blurb now says it supports the food pantry.
+- Charity drive blurb names the Rapid City Area Schools food pantry.
