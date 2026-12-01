@@ -3,6 +3,7 @@ import Image from "next/image";
 import { classicHits, highNotes, coolRhythms, tourWeek, sweetTreats, eventTiers, products, site, charityDrive } from "@/lib/data";
 import { SectionTitle, Star } from "@/components/ui";
 import { Socials } from "@/components/Socials";
+import HideAfter from "@/components/HideAfter";
 
 const categories = [
   { title: "Classic Hits", sub: "Mixed sodas", tone: "bg-teal text-white", drinks: classicHits.filter((d) => d.star).slice(0, 3), from: "from $5.95" },
@@ -79,6 +80,7 @@ export default function Home() {
 
       {/* CHARITY DRIVE */}
       {charityDrive && (
+        <HideAfter until={charityDrive.ends}>
         <section className="mx-auto max-w-6xl px-4 pt-16">
           <div className="card overflow-hidden grid md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-center">
             <a href={charityDrive.link} target="_blank" rel="noopener" className="block border-b-3 md:border-b-0 md:border-r-3 border-ink">
@@ -86,6 +88,7 @@ export default function Home() {
             </a>
             <div className="p-6 md:p-10 text-center md:text-left">
               <span className="pill bg-red text-white">Happening now</span>
+              <span className="pill bg-yellow text-ink ml-2">{charityDrive.endsLabel}</span>
               <h2 className="font-display text-3xl md:text-5xl text-ink mt-3 leading-tight">{charityDrive.title}</h2>
               <p className="font-script text-xl md:text-2xl text-teal-2 mt-2">{charityDrive.partner}</p>
               <p className="text-ink/75 text-lg mt-4">{charityDrive.blurb}</p>
@@ -93,6 +96,7 @@ export default function Home() {
             </div>
           </div>
         </section>
+        </HideAfter>
       )}
 
       {/* CATEGORIES */}
