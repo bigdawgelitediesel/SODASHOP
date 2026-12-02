@@ -317,7 +317,7 @@ export const charityDrive: { title: string; partner: string; blurb: string; ways
   partner: "Lean on Me x Rapid City Area Schools",
   blurb: "Lean on Me is the heart behind The Jukebox Soda Shop. Our drive is raising support for the Rapid City Area Schools food pantry, and every gift helps fill it up.",
   ways: [
-    "Bring items for the pantry to the Jukebox trailer",
+    "Bring canned goods and non-perishable food to the Jukebox trailer",
     "Donate in person at the trailer window",
     "Give online with the button below",
   ],
