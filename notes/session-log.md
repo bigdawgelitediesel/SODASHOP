@@ -128,3 +128,4 @@ Open items for Jacob:
 - Charity drive blurb now says it supports the food pantry.
 - Charity drive blurb names the Rapid City Area Schools food pantry.
 - Wed Dec 2: Founders Park stop replaced with "Closed today"; poster hidden; pop-up until 4 PM MST pointing to Thursday Jukey Sticker Day at Founders Park.
+- Charity drive section: added "Three ways to help" (bring pantry items to the trailer, donate at the trailer window, give online) with a link to the tour page.

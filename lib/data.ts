@@ -312,10 +312,15 @@ export const announcement: Announcement | null = {
 };
 
 // Charity drive shown on the home page under the tour strip. Set to null to hide it.
-export const charityDrive: { title: string; partner: string; blurb: string; link: string; button: string; image: string; endsLabel: string; ends: string } | null = {
+export const charityDrive: { title: string; partner: string; blurb: string; ways: string[]; link: string; button: string; image: string; endsLabel: string; ends: string } | null = {
   title: "Fill Me Up Before You Go\u2011Go", // non-breaking hyphen keeps "Go-Go" together
   partner: "Lean on Me x Rapid City Area Schools",
   blurb: "Lean on Me is the heart behind The Jukebox Soda Shop. Our drive is raising support for the Rapid City Area Schools food pantry, and every gift helps fill it up.",
+  ways: [
+    "Bring items for the pantry to the Jukebox trailer",
+    "Donate in person at the trailer window",
+    "Give online with the button below",
+  ],
   link: "https://square.link/u/gy5U1zcN?src=sheet",
   button: "Give to the drive",
   image: "/img/fill-me-up-drive.webp",

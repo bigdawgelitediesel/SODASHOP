@@ -92,7 +92,17 @@ export default function Home() {
               <h2 className="font-display text-3xl md:text-5xl text-ink mt-3 leading-tight">{charityDrive.title}</h2>
               <p className="font-script text-xl md:text-2xl text-teal-2 mt-2">{charityDrive.partner}</p>
               <p className="text-ink/75 text-lg mt-4">{charityDrive.blurb}</p>
-              <a href={charityDrive.link} target="_blank" rel="noopener" className="btn btn-red mt-6">{charityDrive.button} ♥</a>
+              <p className="font-display text-ink mt-5">Three ways to help</p>
+              <ul className="mt-2 space-y-2 text-left inline-block md:block">
+                {charityDrive.ways.map((w, i) => (
+                  <li key={w} className="flex items-start gap-3 text-ink/85">
+                    <span className="shrink-0 h-7 w-7 rounded-full bg-teal text-white font-display flex items-center justify-center border-2 border-ink">{i + 1}</span>
+                    <span className="pt-0.5">{w}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-ink/70 text-sm mt-3">Find this week&apos;s stops on the <Link href="/tour" className="underline underline-offset-4 font-bold">tour page</Link>.</p>
+              <div><a href={charityDrive.link} target="_blank" rel="noopener" className="btn btn-red mt-6">{charityDrive.button} ♥</a></div>
             </div>
           </div>
         </section>
