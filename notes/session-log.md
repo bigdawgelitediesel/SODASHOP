@@ -127,3 +127,4 @@ Open items for Jacob:
 - Charity drive section now shows "Runs through December 31" and hides itself after 11:59 PM Dec 31 MST (`components/HideAfter.tsx`, `charityDrive.ends`).
 - Charity drive blurb now says it supports the food pantry.
 - Charity drive blurb names the Rapid City Area Schools food pantry.
+- Wed Dec 2: Founders Park stop replaced with "Closed today"; poster hidden; pop-up until 4 PM MST pointing to Thursday Jukey Sticker Day at Founders Park.

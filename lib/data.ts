@@ -262,11 +262,11 @@ export type TourStop = {
 
 export const tourWeek = {
   range: "November 30 to December 6, 2026",
-  poster: "/menus/tour-2026-11-30.webp" as string | null, // this week's poster image in public/menus; null hides it
+  poster: null as string | null, // this week's poster image in public/menus; null hides it. Hidden: "/menus/tour-2026-11-30.webp" still shows Wednesday at Founders Park
   stops: [
     { day: "Monday", date: "Nov 30", title: "Jukebox rehearsing for the upcoming tour", off: true },
     { day: "Tuesday", date: "Dec 1", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
-    { day: "Wednesday", date: "Dec 2", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "9:00 AM to 4:00 PM" },
+    { day: "Wednesday", date: "Dec 2", title: "Closed today", off: true, badge: "Closed" },
     { day: "Thursday", date: "Dec 3", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "10:00 AM to 3:00 PM", holiday: { label: "🥤 Jukey Sticker Day", emoji: "🥤", mascot: true, bg: "#fff1bd" } },
     { day: "Friday", date: "Dec 4", title: "Black Hawk Elementary", address: "7108 Seeaire St, Black Hawk, SD 57718", time: "10:45 AM to 1:00 PM" },
     { day: "Saturday", date: "Dec 5", title: "Zion Lutheran School", address: "4550 Mt Rushmore Rd, Rapid City, SD 57701", time: "7:00 AM to 1:00 PM" },
@@ -300,15 +300,15 @@ export type Announcement = {
 };
 
 export const announcement: Announcement | null = {
-  id: "friday-nov-20",
+  id: "wednesday-dec-2",
   kicker: "Schedule change",
-  title: "We're closed today",
+  title: "We're not out today",
   lines: [
-    { label: "Friday, Nov 20", text: "No trailer stop today. Sorry to miss you!" },
-    { label: "Back Saturday, Nov 21", text: "Turkmas Bazaar at Faith Lutheran Church, 17 Indiana St. 8:00 AM to 2:00 PM" },
+    { label: "Wednesday, Dec 2", text: "No trailer stop today. Sorry to miss you!" },
+    { label: "Back Thursday, Dec 3 \u{1F964}", text: "Jukey Sticker Day at Founders Park, 1510 W Omaha St. 10:00 AM to 3:00 PM" },
   ],
   link: { href: "/tour", label: "See this week's tour" },
-  expires: "2026-11-20T23:00:00Z", // 4:00 PM Friday, Nov 20 in Rapid City (MST)
+  expires: "2026-12-02T23:00:00Z", // 4:00 PM Wednesday, Dec 2 in Rapid City (MST)
 };
 
 // Charity drive shown on the home page under the tour strip. Set to null to hide it.
