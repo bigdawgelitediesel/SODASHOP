@@ -130,3 +130,4 @@ Open items for Jacob:
 - Wed Dec 2: Founders Park stop replaced with "Closed today"; poster hidden; pop-up until 4 PM MST pointing to Thursday Jukey Sticker Day at Founders Park.
 - Charity drive section: added "Three ways to help" (bring pantry items to the trailer, donate at the trailer window, give online) with a link to the tour page.
 - Charity drive step 1 now asks for canned goods and non-perishable food.
+- Backstage Pass menu updated from the new printed menu: added Spice Up Your Life (Classic Hits), Oops! I Bit It Again (High Notes), Apple Bottom Sips (Cool Rhythms); Another One Bites the Apple recipe matched to the menu (Vanilla, not Vanilla Cream). Printable menu-backstage.png replaced.

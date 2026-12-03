@@ -142,7 +142,8 @@ export const backstage = {
     { name: "Purple Reign", mix: "Lemonade + Lavender + Vanilla" },
     { name: "Man in Blackberry", mix: "Root Beer + Orange + Blackberry + Vanilla Cream" },
     { name: "Sweet Land of Sip-erty", mix: "Sprite + Mango + Peach + Coconut Cream" },
-    { name: "Another One Bites the Apple", mix: "Sprite + Blue Raspberry + Green Apple + Fresh Lime + Vanilla Cream" },
+    { name: "Another One Bites the Apple", mix: "Sprite + Green Apple + Blue Raspberry + Vanilla + Fresh Lime" },
+    { name: "Spice Up Your Life", mix: "Dr Pepper + Cinnamon Vanilla + Pumpkin Spice" },
   ]),
   highNotes: byName([
     { name: "Sweet Lemonade O' Mine", mix: "Ultra White Monster + Lemonade + Raspberry Puree + Vanilla + Coconut Cream" },
@@ -152,9 +153,11 @@ export const backstage = {
     { name: "Can You Feel the Force Tonight", mix: "Ultra White Monster + Mountain Dew + Guava + Strawberry + Coconut Popping Pearls" },
     { name: "Red, White, and Bubbly", mix: "Ultra White Monster + Sprite + Blue Raspberry + Coconut + Strawberry" },
     { name: "Electric Paradise", mix: "Ultra White Monster + Fanta Orange + Pineapple + Raspberry + Coconut Cream" },
+    { name: "Oops! I Bit It Again", mix: "Ultra White Monster + Mountain Dew + Green Apple + Watermelon + Fresh Lime" },
   ]),
   coolRhythms: byName([
     { name: "Steal My Sunshine Splash", mix: "Water + Guava + Pineapple + Coconut" },
+    { name: "Apple Bottom Sips", mix: "Water + Green Apple + Raspberry + Mango Puree + Vanilla Cream" },
   ]),
 };
 
