@@ -131,3 +131,4 @@ Open items for Jacob:
 - Charity drive section: added "Three ways to help" (bring pantry items to the trailer, donate at the trailer window, give online) with a link to the tour page.
 - Charity drive step 1 now asks for canned goods and non-perishable food.
 - Backstage Pass menu updated from the new printed menu: added Spice Up Your Life (Classic Hits), Oops! I Bit It Again (High Notes), Apple Bottom Sips (Cool Rhythms); Another One Bites the Apple recipe matched to the menu (Vanilla, not Vanilla Cream). Printable menu-backstage.png replaced.
+- Sat Dec 5: Zion Lutheran School stop replaced with "Closed today"; pop-up until 1 PM MST pointing to Tuesday Dec 8 at Oyate.

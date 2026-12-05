@@ -272,7 +272,7 @@ export const tourWeek = {
     { day: "Wednesday", date: "Dec 2", title: "Closed today", off: true, badge: "Closed" },
     { day: "Thursday", date: "Dec 3", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "10:00 AM to 3:00 PM", holiday: { label: "🥤 Jukey Sticker Day", emoji: "🥤", mascot: true, bg: "#fff1bd" } },
     { day: "Friday", date: "Dec 4", title: "Black Hawk Elementary", address: "7108 Seeaire St, Black Hawk, SD 57718", time: "10:45 AM to 1:00 PM" },
-    { day: "Saturday", date: "Dec 5", title: "Zion Lutheran School", address: "4550 Mt Rushmore Rd, Rapid City, SD 57701", time: "7:00 AM to 1:00 PM" },
+    { day: "Saturday", date: "Dec 5", title: "Closed today", off: true, badge: "Closed" },
     { day: "Sunday", date: "Dec 6", title: "Resting between sets", off: true, note: "Hidden Hits with Almost Home Pet Resort. Drops at 5:00, 6:00, and 7:00 PM." },
   ] as TourStop[],
 };
@@ -303,15 +303,15 @@ export type Announcement = {
 };
 
 export const announcement: Announcement | null = {
-  id: "wednesday-dec-2",
+  id: "saturday-dec-5",
   kicker: "Schedule change",
   title: "We're not out today",
   lines: [
-    { label: "Wednesday, Dec 2", text: "No trailer stop today. Sorry to miss you!" },
-    { label: "Back Thursday, Dec 3 \u{1F964}", text: "Jukey Sticker Day at Founders Park, 1510 W Omaha St. 10:00 AM to 3:00 PM" },
+    { label: "Saturday, Dec 5", text: "No trailer stop today. Sorry to miss you!" },
+    { label: "Next stop: Tuesday, Dec 8", text: "Oyate Health Center, 3200 Canyon Lake Dr, Unit 1. 7:00 AM to 2:00 PM" },
   ],
   link: { href: "/tour", label: "See this week's tour" },
-  expires: "2026-12-02T23:00:00Z", // 4:00 PM Wednesday, Dec 2 in Rapid City (MST)
+  expires: "2026-12-05T20:00:00Z", // 1:00 PM Saturday, Dec 5 in Rapid City (MST)
 };
 
 // Charity drive shown on the home page under the tour strip. Set to null to hide it.
