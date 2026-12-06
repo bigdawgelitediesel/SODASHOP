@@ -264,16 +264,16 @@ export type TourStop = {
 };
 
 export const tourWeek = {
-  range: "November 30 to December 6, 2026",
-  poster: null as string | null, // this week's poster image in public/menus; null hides it. Hidden: "/menus/tour-2026-11-30.webp" still shows Wednesday at Founders Park
+  range: "December 7 to December 13, 2026",
+  poster: null as string | null, // this week's poster image in public/menus; null hides it
   stops: [
-    { day: "Monday", date: "Nov 30", title: "Jukebox rehearsing for the upcoming tour", off: true },
-    { day: "Tuesday", date: "Dec 1", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
-    { day: "Wednesday", date: "Dec 2", title: "Closed today", off: true, badge: "Closed" },
-    { day: "Thursday", date: "Dec 3", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "10:00 AM to 3:00 PM", holiday: { label: "🥤 Jukey Sticker Day", emoji: "🥤", mascot: true, bg: "#fff1bd" } },
-    { day: "Friday", date: "Dec 4", title: "Black Hawk Elementary", address: "7108 Seeaire St, Black Hawk, SD 57718", time: "10:45 AM to 1:00 PM" },
-    { day: "Saturday", date: "Dec 5", title: "Closed today", off: true, badge: "Closed" },
-    { day: "Sunday", date: "Dec 6", title: "Resting between sets", off: true, note: "Hidden Hits with Almost Home Pet Resort. Drops at 5:00, 6:00, and 7:00 PM." },
+    { day: "Monday", date: "Dec 7", title: "Jukebox rehearsing for the upcoming tour", off: true },
+    { day: "Tuesday", date: "Dec 8", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
+    { day: "Wednesday", date: "Dec 9", title: "House of Threads", address: "3448 Sturgis Rd, Rapid City, SD", time: "8:00 AM to 3:30 PM" },
+    { day: "Thursday", date: "Dec 10", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM" },
+    { day: "Friday", date: "Dec 11", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM" },
+    { day: "Saturday", date: "Dec 12", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 3:00 PM" },
+    { day: "Sunday", date: "Dec 13", title: "Resting between sets", off: true, note: "Hidden Hits with Copper and Iron Boutique. Drops at 5:00, 6:00, and 7:00 PM." },
   ] as TourStop[],
 };
 
