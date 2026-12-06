@@ -303,15 +303,15 @@ export type Announcement = {
 };
 
 export const announcement: Announcement | null = {
-  id: "saturday-dec-5",
-  kicker: "Schedule change",
-  title: "We're not out today",
+  id: "hidden-hits-dec-6",
+  kicker: "Hidden Hits today",
+  title: "The hunt is on tonight!",
   lines: [
-    { label: "Saturday, Dec 5", text: "No trailer stop today. Sorry to miss you!" },
-    { label: "Next stop: Tuesday, Dec 8", text: "Oyate Health Center, 3200 Canyon Lake Dr, Unit 1. 7:00 AM to 2:00 PM" },
+    { label: "Sunday, Dec 6", text: "Hidden Hits with Almost Home Pet Resort. Records drop at 5:00, 6:00, and 7:00 PM." },
+    { label: "How it works", text: "Find a hidden Jukebox record and bring it to the trailer for a free drink." },
   ],
-  link: { href: "/tour", label: "See this week's tour" },
-  expires: "2026-12-05T20:00:00Z", // 1:00 PM Saturday, Dec 5 in Rapid City (MST)
+  link: { href: "/hidden-hits", label: "How Hidden Hits works" },
+  expires: "2026-12-07T07:00:00Z", // end of Sunday, Dec 6 in Rapid City (MST)
 };
 
 // Charity drive shown on the home page under the tour strip. Set to null to hide it.

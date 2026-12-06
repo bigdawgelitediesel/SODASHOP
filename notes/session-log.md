@@ -133,3 +133,4 @@ Open items for Jacob:
 - Backstage Pass menu updated from the new printed menu: added Spice Up Your Life (Classic Hits), Oops! I Bit It Again (High Notes), Apple Bottom Sips (Cool Rhythms); Another One Bites the Apple recipe matched to the menu (Vanilla, not Vanilla Cream). Printable menu-backstage.png replaced.
 - Sat Dec 5: Zion Lutheran School stop replaced with "Closed today"; pop-up until 1 PM MST pointing to Tuesday Dec 8 at Oyate.
 - Tour updated to Dec 7 to Dec 13 (Oyate Tue, House of Threads Wed, Founders Thu/Fri/Sat, Hidden Hits with Copper and Iron Boutique Sun). Old poster removed.
+- Pop-up for Sun Dec 6: Hidden Hits today with Almost Home Pet Resort (5, 6, 7 PM), expires end of Sunday MST.
