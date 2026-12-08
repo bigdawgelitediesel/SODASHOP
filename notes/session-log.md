@@ -137,3 +137,4 @@ Open items for Jacob:
 - Added the Dec 7 to Dec 13 poster (`tour-2026-12-07.webp`).
 - Wed Dec 9: House of Threads stop replaced with "Closed due to high winds"; poster hidden until a new one arrives.
 - Wed Dec 9 now shows "Resting between sets" (day off) instead of the high-winds notice.
+- Swapped in the updated Dec 7 to Dec 13 poster (`tour-2026-12-07b.webp`, Wednesday resting). Pop-up turned off (announcement = null).

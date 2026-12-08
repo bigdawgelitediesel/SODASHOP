@@ -265,7 +265,7 @@ export type TourStop = {
 
 export const tourWeek = {
   range: "December 7 to December 13, 2026",
-  poster: null as string | null, // this week's poster image in public/menus; null hides it. Hidden: "/menus/tour-2026-12-07.webp" still shows Wednesday at House of Threads
+  poster: "/menus/tour-2026-12-07b.webp" as string | null, // this week's poster image in public/menus; null hides it
   stops: [
     { day: "Monday", date: "Dec 7", title: "Jukebox rehearsing for the upcoming tour", off: true },
     { day: "Tuesday", date: "Dec 8", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
@@ -302,17 +302,7 @@ export type Announcement = {
   expires: string; // ISO time; Rapid City is UTC-6 in October (MDT)
 };
 
-export const announcement: Announcement | null = {
-  id: "hidden-hits-dec-6",
-  kicker: "Hidden Hits today",
-  title: "The hunt is on tonight!",
-  lines: [
-    { label: "Sunday, Dec 6", text: "Hidden Hits with Almost Home Pet Resort. Records drop at 5:00, 6:00, and 7:00 PM." },
-    { label: "How it works", text: "Find a hidden Jukebox record and bring it to the trailer for a free drink." },
-  ],
-  link: { href: "/hidden-hits", label: "How Hidden Hits works" },
-  expires: "2026-12-07T07:00:00Z", // end of Sunday, Dec 6 in Rapid City (MST)
-};
+export const announcement: Announcement | null = null;
 
 // Charity drive shown on the home page under the tour strip. Set to null to hide it.
 export const charityDrive: { title: string; partner: string; blurb: string; ways: string[]; link: string; button: string; image: string; endsLabel: string; ends: string } | null = {
