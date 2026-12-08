@@ -136,3 +136,4 @@ Open items for Jacob:
 - Pop-up for Sun Dec 6: Hidden Hits today with Almost Home Pet Resort (5, 6, 7 PM), expires end of Sunday MST.
 - Added the Dec 7 to Dec 13 poster (`tour-2026-12-07.webp`).
 - Wed Dec 9: House of Threads stop replaced with "Closed due to high winds"; poster hidden until a new one arrives.
+- Wed Dec 9 now shows "Resting between sets" (day off) instead of the high-winds notice.
