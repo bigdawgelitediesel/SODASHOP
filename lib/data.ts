@@ -305,7 +305,7 @@ export type Announcement = {
 export const announcement: Announcement | null = null;
 
 // Charity drive shown on the home page under the tour strip. Set to null to hide it.
-export const charityDrive: { title: string; partner: string; blurb: string; ways: string[]; link: string; button: string; image: string; endsLabel: string; ends: string } | null = {
+export const charityDrive: { title: string; partner: string; blurb: string; ways: string[]; link: string; button: string; image: string; endsLabel: string; ends: string; progress?: { label: string; image: string; alt: string } } | null = {
   title: "Fill Me Up Before You Go\u2011Go", // non-breaking hyphen keeps "Go-Go" together
   partner: "Lean on Me x Rapid City Area Schools",
   blurb: "Lean on Me is the heart behind The Jukebox Soda Shop. Our drive is raising support for the Rapid City Area Schools food pantry, and every gift helps fill it up.",
@@ -319,4 +319,10 @@ export const charityDrive: { title: string; partner: string; blurb: string; ways
   image: "/img/fill-me-up-drive.webp",
   endsLabel: "Runs through December 31",
   ends: "2027-01-01T07:00:00Z", // the section hides itself after 11:59 PM Dec 31 in Rapid City (MST)
+  // Latest progress graphic, shown under the drive card. Replace image + label for each update.
+  progress: {
+    label: "Update as of 12/14",
+    image: "/img/fill-me-up-progress-2026-12-14.webp",
+    alt: "Fill Me Up Before You Go-Go progress update: $95 raised, 19% of the $500 goal, $405 to go. 116 of 250 pantry items collected, 134 to go, just 9 more items to reach the halfway mark. The Jukebox Soda Shop is donating a percentage of December net sales.",
+  },
 };

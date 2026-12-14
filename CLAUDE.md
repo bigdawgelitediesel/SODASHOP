@@ -22,7 +22,7 @@ This repo is the website for The Jukebox Soda Shop, a family-owned mobile dirty-
 
 **Pop-up announcement:** edit `announcement` in `lib/data.ts` (title, lines, link, `expires` as an ISO time; Rapid City is UTC-6 in summer/fall, UTC-7 in winter). Set it to `null` to turn the pop-up off. `components/Announcement.tsx` shows it on every visit and reload until it expires.
 
-**Charity drive:** edit `charityDrive` in `lib/data.ts` (title, partner, blurb, donation link, button text, image, `endsLabel`, and `ends` as an ISO time). The section hides itself in the browser after `ends`; set it to `null` to remove it for good.
+**Charity drive:** edit `charityDrive` in `lib/data.ts` (title, partner, blurb, donation link, button text, image, `endsLabel`, `ends` as an ISO time, and `progress` for the latest progress graphic: drop the new image in `public/img/` with a dated name and update its label and alt text). The section hides itself in the browser after `ends`; set it to `null` to remove it for good.
 
 **Change prices:** `pricing`, `kidsPrice`, `caffeineShot`, `syrupAddIns.price`, `extraAddIns.price`, `eventTiers`, `eventAddOns`, `eventTerms`.
 

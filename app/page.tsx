@@ -105,6 +105,13 @@ export default function Home() {
               <div><a href={charityDrive.link} target="_blank" rel="noopener" className="btn btn-red mt-6">{charityDrive.button} ♥</a></div>
             </div>
           </div>
+          {charityDrive.progress && (
+            <div className="mt-8 max-w-xl mx-auto text-center">
+              <span className="pill bg-teal text-white">{charityDrive.progress.label}</span>
+              <Image src={charityDrive.progress.image} alt={charityDrive.progress.alt} width={1254} height={1254}
+                     className="mt-4 w-full h-auto rounded-2xl border-3 border-ink shadow-[8px_8px_0_#16213a]" />
+            </div>
+          )}
         </section>
         </HideAfter>
       )}

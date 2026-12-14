@@ -142,3 +142,4 @@ Open items for Jacob:
 - Tour updated to Dec 14 to Dec 20 (Oyate Tue, Founders Wed/Fri, House of Threads Thu, Holiday Sip N' Shop at Naja Shrine Center Sat with a holiday card, Hidden Hits with Caricatures by Alyssa Sun). Old poster removed.
 - Thu Dec 17 stop renamed to "House of Thread" (correct name).
 - Added the Dec 14 to Dec 20 poster (`tour-2026-12-14.webp`).
+- Home page: drive progress graphic ("Update as of 12/14": $95 of $500, 116 of 250 items) under the drive card (`charityDrive.progress`).
