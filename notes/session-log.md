@@ -141,3 +141,4 @@ Open items for Jacob:
 - Fri Dec 11: Founders Park stop removed (resting between sets); poster hidden.
 - Tour updated to Dec 14 to Dec 20 (Oyate Tue, Founders Wed/Fri, House of Threads Thu, Holiday Sip N' Shop at Naja Shrine Center Sat with a holiday card, Hidden Hits with Caricatures by Alyssa Sun). Old poster removed.
 - Thu Dec 17 stop renamed to "House of Thread" (correct name).
+- Added the Dec 14 to Dec 20 poster (`tour-2026-12-14.webp`).
