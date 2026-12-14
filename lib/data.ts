@@ -264,16 +264,16 @@ export type TourStop = {
 };
 
 export const tourWeek = {
-  range: "December 7 to December 13, 2026",
-  poster: null as string | null, // this week's poster image in public/menus; null hides it. Hidden: "/menus/tour-2026-12-07b.webp" still shows Friday at Founders Park
+  range: "December 14 to December 20, 2026",
+  poster: null as string | null, // this week's poster image in public/menus; null hides it
   stops: [
-    { day: "Monday", date: "Dec 7", title: "Jukebox rehearsing for the upcoming tour", off: true },
-    { day: "Tuesday", date: "Dec 8", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
-    { day: "Wednesday", date: "Dec 9", title: "Resting between sets", off: true },
-    { day: "Thursday", date: "Dec 10", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM" },
-    { day: "Friday", date: "Dec 11", title: "Resting between sets", off: true },
-    { day: "Saturday", date: "Dec 12", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 3:00 PM" },
-    { day: "Sunday", date: "Dec 13", title: "Resting between sets", off: true, note: "Hidden Hits with Copper and Iron Boutique. Drops at 5:00, 6:00, and 7:00 PM." },
+    { day: "Monday", date: "Dec 14", title: "Jukebox rehearsing for the upcoming tour", off: true },
+    { day: "Tuesday", date: "Dec 15", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
+    { day: "Wednesday", date: "Dec 16", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM" },
+    { day: "Thursday", date: "Dec 17", title: "House of Threads", address: "3448 Sturgis Rd, Rapid City, SD", time: "8:00 AM to 3:30 PM" },
+    { day: "Friday", date: "Dec 18", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM" },
+    { day: "Saturday", date: "Dec 19", title: "Holiday Sip N' Shop at Naja Shrine Center", address: "4091 Sturgis Rd, Rapid City, SD", time: "9:00 AM to 3:00 PM", holiday: { label: "🎄 Holiday event", emoji: "🎄", decor: "🎄 ❄️", bg: "#dff3f1" } },
+    { day: "Sunday", date: "Dec 20", title: "Resting between sets", off: true, note: "Hidden Hits are still dropping with Caricatures by Alyssa. Drops at 5:00, 6:00, and 7:00 PM." },
   ] as TourStop[],
 };
 

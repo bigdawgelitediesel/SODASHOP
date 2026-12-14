@@ -139,3 +139,4 @@ Open items for Jacob:
 - Wed Dec 9 now shows "Resting between sets" (day off) instead of the high-winds notice.
 - Swapped in the updated Dec 7 to Dec 13 poster (`tour-2026-12-07b.webp`, Wednesday resting). Pop-up turned off (announcement = null).
 - Fri Dec 11: Founders Park stop removed (resting between sets); poster hidden.
+- Tour updated to Dec 14 to Dec 20 (Oyate Tue, Founders Wed/Fri, House of Threads Thu, Holiday Sip N' Shop at Naja Shrine Center Sat with a holiday card, Hidden Hits with Caricatures by Alyssa Sun). Old poster removed.
