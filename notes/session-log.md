@@ -143,3 +143,4 @@ Open items for Jacob:
 - Thu Dec 17 stop renamed to "House of Thread" (correct name).
 - Added the Dec 14 to Dec 20 poster (`tour-2026-12-14.webp`).
 - Home page: drive progress graphic ("Update as of 12/14": $95 of $500, 116 of 250 items) under the drive card (`charityDrive.progress`).
+- Wed Dec 16: Founders Park stop removed (resting between sets).
