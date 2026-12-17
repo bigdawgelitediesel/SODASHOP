@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { eventTiers, eventAddOns, eventDiscounts, eventTerms, site } from "@/lib/data";
 import { PageHero, SectionTitle } from "@/components/ui";
 
-export const metadata: Metadata = {
-  title: "Mobile Soda Bar for Events, Rapid City SD",
-  description: "Book The Jukebox Soda Shop mobile soda bar for weddings, parties, corporate events, schools, and fundraisers in Rapid City and the Black Hills.",
-  alternates: { canonical: "/events" },
-};
+export const metadata: Metadata = pageMeta("/events", "Mobile Soda Bar for Events, Rapid City SD", "Book The Jukebox Soda Shop mobile soda bar for weddings, parties, corporate events, schools, and fundraisers in Rapid City and the Black Hills.");
 
 const occasions = ["Weddings", "Corporate events", "Employee appreciation", "School functions", "Fundraisers", "Birthday parties", "Festivals & fairs", "Community celebrations"];
 

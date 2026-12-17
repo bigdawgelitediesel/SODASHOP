@@ -1,15 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { Suspense } from "react";
 import { site } from "@/lib/data";
 import { PageHero } from "@/components/ui";
 import { Socials } from "@/components/Socials";
 import ContactForm from "@/components/ContactForm";
 
-export const metadata: Metadata = {
-  title: "Contact & Booking",
-  description: "Contact The Jukebox Soda Shop in Rapid City, SD: book the soda trailer for your event, ask about the menu, or set up a Hidden Hits collaboration.",
-  alternates: { canonical: "/contact" },
-};
+export const metadata: Metadata = pageMeta("/contact", "Contact & Booking", "Contact The Jukebox Soda Shop in Rapid City, SD: book the soda trailer for your event, ask about the menu, or set up a Hidden Hits collaboration.");
 
 export default function ContactPage() {
   return (

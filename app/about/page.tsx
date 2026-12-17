@@ -1,14 +1,11 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { PageHero, SectionTitle } from "@/components/ui";
 import { Socials } from "@/components/Socials";
 
-export const metadata: Metadata = {
-  title: "About Our Family-Owned Soda Shop",
-  description: "The story of The Jukebox Soda Shop, a family-owned mobile dirty soda trailer in Rapid City, South Dakota, inspired by the golden age of rock and roll.",
-  alternates: { canonical: "/about" },
-};
+export const metadata: Metadata = pageMeta("/about", "About Our Family-Owned Soda Shop", "The story of The Jukebox Soda Shop, a family-owned mobile dirty soda trailer in Rapid City, South Dakota, inspired by the golden age of rock and roll.");
 
 const values = [
   { title: "Handcrafted", body: "Mixed sodas, flavored waters, energy drinks, and specialty beverages made with premium ingredients and a music-inspired twist." },

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -9,11 +10,7 @@ import { PageHero, SectionTitle, MenuCard, DrinkRow, Star } from "@/components/u
 import { FacebookIcon } from "@/components/Socials";
 import MenuJump from "@/components/MenuJump";
 
-export const metadata: Metadata = {
-  title: "Dirty Soda Menu, Rapid City SD",
-  description: "The Jukebox Soda Shop menu: dirty sodas, custom energy drinks, flavored waters, kids drinks, sweet treats, and seasonal specials in Rapid City, SD.",
-  alternates: { canonical: "/menu" },
-};
+export const metadata: Metadata = pageMeta("/menu", "Dirty Soda Menu, Rapid City SD", "The Jukebox Soda Shop menu: dirty sodas, custom energy drinks, flavored waters, kids drinks, sweet treats, and seasonal specials in Rapid City, SD.");
 
 const jump = [
   { href: "#classic-hits", label: "Classic Hits" },

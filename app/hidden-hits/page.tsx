@@ -1,15 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { hiddenHitsDrops } from "@/lib/data";
 import { PageHero, SectionTitle } from "@/components/ui";
 import { Socials } from "@/components/Socials";
 
-export const metadata: Metadata = {
-  title: "Hidden Hits Sunday Treasure Hunt",
-  description: "Hidden Hits is a weekly Sunday treasure hunt around Rapid City, SD. Find a hidden Jukebox record, bring it to the trailer, and win a free drink.",
-  alternates: { canonical: "/hidden-hits" },
-};
+export const metadata: Metadata = pageMeta("/hidden-hits", "Hidden Hits Sunday Treasure Hunt", "Hidden Hits is a weekly Sunday treasure hunt around Rapid City, SD. Find a hidden Jukebox record, bring it to the trailer, and win a free drink.");
 
 const steps = [
   { n: "1", title: "Follow the drops", body: "Every Sunday we hide three Jukebox records somewhere around the Rapid City area and announce each drop on Facebook and Instagram." },

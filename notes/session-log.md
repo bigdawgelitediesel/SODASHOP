@@ -144,3 +144,4 @@ Open items for Jacob:
 - Added the Dec 14 to Dec 20 poster (`tour-2026-12-14.webp`).
 - Home page: drive progress graphic ("Update as of 12/14": $95 of $500, 116 of 250 items) under the drive card (`charityDrive.progress`).
 - Wed Dec 16: Founders Park stop removed (resting between sets).
+- SEO fixes: each page has its own link-preview title/description/url (`pageMeta` in lib/seo.ts), og:url added, hasMenu in the business JSON-LD, Directions links no longer add "SD" twice, siteUrl fallback now www.jukeboxsoda.com.

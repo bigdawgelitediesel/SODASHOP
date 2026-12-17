@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
 import { products, site } from "@/lib/data";
 import { PageHero } from "@/components/ui";
 
-export const metadata: Metadata = {
-  title: "Jukebox Merch Store",
-  description: "Jukebox Soda Shop merch: retro tees, vinyl-record earrings and necklaces, and motel keychains from our Rapid City soda trailer.",
-  alternates: { canonical: "/store" },
-};
+export const metadata: Metadata = pageMeta("/store", "Jukebox Merch Store", "Jukebox Soda Shop merch: retro tees, vinyl-record earrings and necklaces, and motel keychains from our Rapid City soda trailer.");
 
 export default function StorePage() {
   return (

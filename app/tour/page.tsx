@@ -1,18 +1,15 @@
 import Image from "next/image";
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { tourWeek } from "@/lib/data";
 import { PageHero } from "@/components/ui";
 import { Socials } from "@/components/Socials";
 
-export const metadata: Metadata = {
-  title: "This Week's Soda Trailer Schedule",
-  description: "Where to find The Jukebox Soda Shop dirty soda trailer this week: daily stops, hours, and addresses around Rapid City and the Black Hills.",
-  alternates: { canonical: "/tour" },
-};
+export const metadata: Metadata = pageMeta("/tour", "This Week's Soda Trailer Schedule", "Where to find The Jukebox Soda Shop dirty soda trailer this week: daily stops, hours, and addresses around Rapid City and the Black Hills.");
 
 function mapsHref(address: string) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address + ", SD")}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(/\bSD\b/.test(address) ? address : `${address}, SD`)}`;
 }
 
 export default function TourPage() {

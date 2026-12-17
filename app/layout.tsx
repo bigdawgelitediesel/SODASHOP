@@ -5,6 +5,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Announcement from "@/components/Announcement";
 import { site, siteUrl } from "@/lib/data";
+import { ogBase } from "@/lib/seo";
 
 const display = Lilita_One({ weight: "400", subsets: ["latin"], variable: "--font-display" });
 const script = Pacifico({ weight: "400", subsets: ["latin"], variable: "--font-script" });
@@ -23,11 +24,10 @@ export const metadata: Metadata = {
     "Family-owned mobile dirty soda shop in Rapid City, SD. Handcrafted sodas, energy drinks, flavored waters, and treats, each named after a classic hit.",
   alternates: { canonical: "/" },
   openGraph: {
-    type: "website",
-    siteName: "The Jukebox Soda Shop",
-    title: "The Jukebox Soda Shop",
-    description: "It's not just a soda. It's your soundtrack. Rapid City, SD.",
-    images: [{ url: "/img/og-trailer.jpg", width: 1200, height: 630, alt: "The Jukebox Soda Shop trailer" }],
+    ...ogBase,
+    title: "The Jukebox Soda Shop | Dirty Sodas in Rapid City, SD",
+    description: "It's not just a soda. It's your soundtrack. Handcrafted dirty sodas, energy drinks, and treats in Rapid City, SD.",
+    url: "/",
   },
 };
 
@@ -49,6 +49,7 @@ const businessJsonLd = {
     { "@type": "City", name: "Rapid City, SD" },
     { "@type": "Place", name: "Black Hills, South Dakota" },
   ],
+  hasMenu: `${siteUrl}/menu`,
   sameAs: [site.facebook, site.instagram],
 };
 
