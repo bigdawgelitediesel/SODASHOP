@@ -146,3 +146,4 @@ Open items for Jacob:
 - Wed Dec 16: Founders Park stop removed (resting between sets).
 - SEO fixes: each page has its own link-preview title/description/url (`pageMeta` in lib/seo.ts), og:url added, hasMenu in the business JSON-LD, Directions links no longer add "SD" twice, siteUrl fallback now www.jukeboxsoda.com.
 - Deleted the unused fall drink cutout photos (spice-up-your-life, apple-bottom-sips, oops-i-bit-it-again). The fall "Name that tune" ad PNGs in marketing/ads remain, but its source can no longer be re-rendered.
+- Removed the fall drinks ad (images, source, README section). The fall seasonal menu image was already gone from the site (menu-fall.png returns 404). Spice Up Your Life, Apple Bottom Sips, and Oops! I Bit It Again stay on the Backstage Pass menu.
