@@ -148,3 +148,4 @@ Open items for Jacob:
 - Deleted the unused fall drink cutout photos (spice-up-your-life, apple-bottom-sips, oops-i-bit-it-again). The fall "Name that tune" ad PNGs in marketing/ads remain, but its source can no longer be re-rendered.
 - Removed the fall drinks ad (images, source, README section). The fall seasonal menu image was already gone from the site (menu-fall.png returns 404). Spice Up Your Life, Apple Bottom Sips, and Oops! I Bit It Again stay on the Backstage Pass menu.
 - Tour updated to Dec 21 to Dec 27 (Oyate Tue, Founders Wed, Fleet Farm Thu, off for Christmas Fri, off Sat, Hidden Hits with Jess Bakes Sun). Old poster removed.
+- Added the Dec 21 to Dec 27 poster (`tour-2026-12-21.webp`).
