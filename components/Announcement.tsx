@@ -7,9 +7,12 @@ import { announcement } from "@/lib/data";
 export default function Announcement() {
   const [open, setOpen] = useState(false);
 
-  // Shows on every visit and reload until it expires; closing only hides it for this page view.
+  // Shows on every visit and reload between `starts` (if set) and `expires`; closing only hides it for this page view.
   useEffect(() => {
-    if (announcement && Date.now() < Date.parse(announcement.expires)) setOpen(true);
+    if (!announcement) return;
+    const now = Date.now();
+    const started = !announcement.starts || now >= Date.parse(announcement.starts);
+    if (started && now < Date.parse(announcement.expires)) setOpen(true);
   }, []);
 
   useEffect(() => {

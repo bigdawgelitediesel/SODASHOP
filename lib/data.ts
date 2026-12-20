@@ -299,10 +299,22 @@ export type Announcement = {
   title: string;
   lines: { label: string; text: string }[];
   link: { href: string; label: string };
-  expires: string; // ISO time; Rapid City is UTC-6 in October (MDT)
+  starts?: string; // optional ISO time; the pop-up waits until then
+  expires: string; // ISO time; Rapid City is UTC-6 in summer (MDT), UTC-7 in winter (MST)
 };
 
-export const announcement: Announcement | null = null;
+export const announcement: Announcement | null = {
+  id: "christmas-2026",
+  kicker: "Merry Christmas!",
+  title: "\u{1F384} Happy holidays from the Jukebox",
+  lines: [
+    { label: "Friday, Dec 25", text: "We're off today celebrating with family. Thank you for making 2026 such a sweet year!" },
+    { label: "Sunday, Dec 27", text: "Hidden Hits with Jess Bakes. Records drop at 5:00, 6:00, and 7:00 PM." },
+  ],
+  link: { href: "/tour", label: "See this week's tour" },
+  starts: "2026-12-25T07:00:00Z", // 12:00 AM Christmas Day in Rapid City (MST)
+  expires: "2026-12-26T07:00:00Z", // end of Christmas Day in Rapid City (MST)
+};
 
 // Charity drive shown on the home page under the tour strip. Set to null to hide it.
 export const charityDrive: { title: string; partner: string; blurb: string; ways: string[]; link: string; button: string; image: string; endsLabel: string; ends: string; progress?: { label: string; image: string; alt: string } } | null = {

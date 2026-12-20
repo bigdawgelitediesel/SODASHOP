@@ -149,3 +149,4 @@ Open items for Jacob:
 - Removed the fall drinks ad (images, source, README section). The fall seasonal menu image was already gone from the site (menu-fall.png returns 404). Spice Up Your Life, Apple Bottom Sips, and Oops! I Bit It Again stay on the Backstage Pass menu.
 - Tour updated to Dec 21 to Dec 27 (Oyate Tue, Founders Wed, Fleet Farm Thu, off for Christmas Fri, off Sat, Hidden Hits with Jess Bakes Sun). Old poster removed.
 - Added the Dec 21 to Dec 27 poster (`tour-2026-12-21.webp`).
+- Christmas pop-up for Fri Dec 25 (starts midnight, ends end of day MST). Announcement now supports an optional `starts` time.
