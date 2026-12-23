@@ -269,7 +269,7 @@ export const tourWeek = {
   stops: [
     { day: "Monday", date: "Dec 21", title: "Jukebox rehearsing for the upcoming tour", off: true },
     { day: "Tuesday", date: "Dec 22", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
-    { day: "Wednesday", date: "Dec 23", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM" },
+    { day: "Wednesday", date: "Dec 23", title: "Resting between sets", off: true },
     { day: "Thursday", date: "Dec 24", title: "Fleet Farm", address: "1001 E Mall Dr, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM" },
     { day: "Friday", date: "Dec 25", title: "Merry Christmas!", off: true, badge: "Off for Christmas", holiday: { label: "🎄 Christmas", emoji: "🎄", decor: "🎄 🎁", bg: "#dff3f1" } },
     { day: "Saturday", date: "Dec 26", title: "Jukebox off", off: true },

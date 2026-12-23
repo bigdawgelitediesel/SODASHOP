@@ -151,3 +151,4 @@ Open items for Jacob:
 - Added the Dec 21 to Dec 27 poster (`tour-2026-12-21.webp`).
 - Christmas pop-up for Fri Dec 25 (starts midnight, ends end of day MST). Announcement now supports an optional `starts` time.
 - Wrote marketing/google-menu.md: copy-paste guide for the Google Business Profile menu (52 items from lib/data.ts, one price each with sizes in the description).
+- Wed Dec 23: Founders Park stop removed (resting between sets).
