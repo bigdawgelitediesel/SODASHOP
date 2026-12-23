@@ -265,7 +265,7 @@ export type TourStop = {
 
 export const tourWeek = {
   range: "December 21 to December 27, 2026",
-  poster: "/menus/tour-2026-12-21.webp" as string | null, // this week's poster image in public/menus; null hides it
+  poster: null as string | null, // this week's poster image in public/menus; null hides it. Hidden: "/menus/tour-2026-12-21.webp" still shows Wednesday at Founders Park
   stops: [
     { day: "Monday", date: "Dec 21", title: "Jukebox rehearsing for the upcoming tour", off: true },
     { day: "Tuesday", date: "Dec 22", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
@@ -303,18 +303,34 @@ export type Announcement = {
   expires: string; // ISO time; Rapid City is UTC-6 in summer (MDT), UTC-7 in winter (MST)
 };
 
-export const announcement: Announcement | null = {
-  id: "christmas-2026",
-  kicker: "Merry Christmas!",
-  title: "\u{1F384} Happy holidays from the Jukebox",
-  lines: [
-    { label: "Friday, Dec 25", text: "We're off today celebrating with family. Thank you for making 2026 such a sweet year!" },
-    { label: "Sunday, Dec 27", text: "Hidden Hits with Jess Bakes. Records drop at 5:00, 6:00, and 7:00 PM." },
-  ],
-  link: { href: "/tour", label: "See this week's tour" },
-  starts: "2026-12-25T07:00:00Z", // 12:00 AM Christmas Day in Rapid City (MST)
-  expires: "2026-12-26T07:00:00Z", // end of Christmas Day in Rapid City (MST)
-};
+// Pop-ups, shown one at a time: the first one whose window (starts..expires) includes now.
+// Remove old entries once they have expired.
+export const announcements: Announcement[] = [
+  {
+    id: "wednesday-dec-23",
+    kicker: "Schedule change",
+    title: "We're not out today",
+    lines: [
+      { label: "Wednesday, Dec 23", text: "No trailer stop today. Sorry to miss you!" },
+      { label: "Back Thursday, Dec 24", text: "Fleet Farm, 1001 E Mall Dr. 8:00 AM to 4:00 PM" },
+    ],
+    link: { href: "/tour", label: "See this week's tour" },
+    expires: "2026-12-24T07:00:00Z", // end of Wednesday, Dec 23 in Rapid City (MST)
+  },
+  {
+    id: "christmas-2026",
+    kicker: "Merry Christmas!",
+    title: "\u{1F384} Happy holidays from the Jukebox",
+    lines: [
+      { label: "Friday, Dec 25", text: "We're off today celebrating with family. Thank you for making 2026 such a sweet year!" },
+      { label: "Sunday, Dec 27", text: "Hidden Hits with Jess Bakes. Records drop at 5:00, 6:00, and 7:00 PM." },
+    ],
+    link: { href: "/tour", label: "See this week's tour" },
+    starts: "2026-12-25T07:00:00Z", // 12:00 AM Christmas Day in Rapid City (MST)
+    expires: "2026-12-26T07:00:00Z", // end of Christmas Day in Rapid City (MST)
+  },
+];
+
 
 // Charity drive shown on the home page under the tour strip. Set to null to hide it.
 export const charityDrive: { title: string; partner: string; blurb: string; ways: string[]; link: string; button: string; image: string; endsLabel: string; ends: string; progress?: { label: string; image: string; alt: string } } | null = {

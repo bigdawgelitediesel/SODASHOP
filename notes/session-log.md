@@ -152,3 +152,4 @@ Open items for Jacob:
 - Christmas pop-up for Fri Dec 25 (starts midnight, ends end of day MST). Announcement now supports an optional `starts` time.
 - Wrote marketing/google-menu.md: copy-paste guide for the Google Business Profile menu (52 items from lib/data.ts, one price each with sizes in the description).
 - Wed Dec 23: Founders Park stop removed (resting between sets).
+- Wed Dec 23: poster hidden; pop-up for today (back Thursday at Fleet Farm). Pop-ups are now a list (`announcements`) so several can be scheduled; the Christmas one is kept.

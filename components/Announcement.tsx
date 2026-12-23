@@ -2,17 +2,23 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { announcement } from "@/lib/data";
+import { announcements, type Announcement as AnnouncementData } from "@/lib/data";
 
 export default function Announcement() {
+  const [announcement, setAnnouncement] = useState<AnnouncementData | null>(null);
   const [open, setOpen] = useState(false);
 
-  // Shows on every visit and reload between `starts` (if set) and `expires`; closing only hides it for this page view.
+  // Picks the first pop-up whose window includes now. Shows on every visit and reload;
+  // closing only hides it for this page view.
   useEffect(() => {
-    if (!announcement) return;
     const now = Date.now();
-    const started = !announcement.starts || now >= Date.parse(announcement.starts);
-    if (started && now < Date.parse(announcement.expires)) setOpen(true);
+    const active = announcements.find(
+      (a) => (!a.starts || now >= Date.parse(a.starts)) && now < Date.parse(a.expires),
+    );
+    if (active) {
+      setAnnouncement(active);
+      setOpen(true);
+    }
   }, []);
 
   useEffect(() => {
