@@ -264,16 +264,16 @@ export type TourStop = {
 };
 
 export const tourWeek = {
-  range: "December 21 to December 27, 2026",
-  poster: null as string | null, // this week's poster image in public/menus; null hides it. Hidden: "/menus/tour-2026-12-21.webp" still shows Wednesday at Founders Park
+  range: "December 28, 2026 to January 3, 2027",
+  poster: "/menus/tour-2026-12-28.webp" as string | null, // this week's poster image in public/menus; null hides it
   stops: [
-    { day: "Monday", date: "Dec 21", title: "Jukebox rehearsing for the upcoming tour", off: true },
-    { day: "Tuesday", date: "Dec 22", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
-    { day: "Wednesday", date: "Dec 23", title: "Resting between sets", off: true },
-    { day: "Thursday", date: "Dec 24", title: "Fleet Farm", address: "1001 E Mall Dr, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM" },
-    { day: "Friday", date: "Dec 25", title: "Merry Christmas!", off: true, badge: "Off for Christmas", holiday: { label: "🎄 Christmas", emoji: "🎄", decor: "🎄 🎁", bg: "#dff3f1" } },
-    { day: "Saturday", date: "Dec 26", title: "Jukebox off", off: true },
-    { day: "Sunday", date: "Dec 27", title: "Resting between sets", off: true, note: "Hidden Hits with Jess Bakes. Drops at 5:00, 6:00, and 7:00 PM." },
+    { day: "Monday", date: "Dec 28", title: "Jukebox rehearsing for the upcoming tour", off: true },
+    { day: "Tuesday", date: "Dec 29", title: "Oyate Health Center", address: "3200 Canyon Lake Dr, Unit 1, Rapid City, SD 57702", time: "7:00 AM to 2:00 PM" },
+    { day: "Wednesday", date: "Dec 30", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM" },
+    { day: "Thursday", date: "Dec 31", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM", holiday: { label: "\u{1F389} New Year's Eve", emoji: "\u{1F389}", note: "Last day to give to the Fill Me Up Before You Go-Go food drive!", bg: "#fff1bd" } },
+    { day: "Friday", date: "Jan 1", title: "Happy New Year!", off: true, badge: "Off for New Year's Day", holiday: { label: "\u{1F38A} New Year's Day", emoji: "\u{1F38A}", decor: "\u{1F389} \u{2728}", bg: "#dff3f1" } },
+    { day: "Saturday", date: "Jan 2", title: "Founders Park", address: "1510 W Omaha St, Rapid City, SD 57701", time: "8:00 AM to 4:00 PM" },
+    { day: "Sunday", date: "Jan 3", title: "Resting between sets", off: true, note: "Hidden Hits with Seeds 4 Light. Drops at 5:00, 6:00, and 7:00 PM." },
   ] as TourStop[],
 };
 
@@ -305,31 +305,7 @@ export type Announcement = {
 
 // Pop-ups, shown one at a time: the first one whose window (starts..expires) includes now.
 // Remove old entries once they have expired.
-export const announcements: Announcement[] = [
-  {
-    id: "wednesday-dec-23",
-    kicker: "Schedule change",
-    title: "We're not out today",
-    lines: [
-      { label: "Wednesday, Dec 23", text: "No trailer stop today. Sorry to miss you!" },
-      { label: "Back Thursday, Dec 24", text: "Fleet Farm, 1001 E Mall Dr. 8:00 AM to 4:00 PM" },
-    ],
-    link: { href: "/tour", label: "See this week's tour" },
-    expires: "2026-12-24T07:00:00Z", // end of Wednesday, Dec 23 in Rapid City (MST)
-  },
-  {
-    id: "christmas-2026",
-    kicker: "Merry Christmas!",
-    title: "\u{1F384} Happy holidays from the Jukebox",
-    lines: [
-      { label: "Friday, Dec 25", text: "We're off today celebrating with family. Thank you for making 2026 such a sweet year!" },
-      { label: "Sunday, Dec 27", text: "Hidden Hits with Jess Bakes. Records drop at 5:00, 6:00, and 7:00 PM." },
-    ],
-    link: { href: "/tour", label: "See this week's tour" },
-    starts: "2026-12-25T07:00:00Z", // 12:00 AM Christmas Day in Rapid City (MST)
-    expires: "2026-12-26T07:00:00Z", // end of Christmas Day in Rapid City (MST)
-  },
-];
+export const announcements: Announcement[] = [];
 
 
 // Charity drive shown on the home page under the tour strip. Set to null to hide it.
