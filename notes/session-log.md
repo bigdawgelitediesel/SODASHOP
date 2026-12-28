@@ -155,3 +155,4 @@ Open items for Jacob:
 - Wed Dec 23: poster hidden; pop-up for today (back Thursday at Fleet Farm). Pop-ups are now a list (`announcements`) so several can be scheduled; the Christmas one is kept.
 - Drive progress graphic updated: "Update as of 12/22" ($115 of $500, 116 of 250 items).
 - Tour updated to Dec 28 to Jan 3 (Oyate Tue, Founders Wed/Thu/Sat, off New Year's Day, Hidden Hits with Seeds 4 Light Sun) with the new poster; New Year's Eve card notes the drive's last day. Cleared expired pop-ups.
+- Drive progress graphic updated: "Updated as of Dec 28" ($145 of $500, 136 of 250 items).

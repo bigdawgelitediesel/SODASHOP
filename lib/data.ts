@@ -325,8 +325,8 @@ export const charityDrive: { title: string; partner: string; blurb: string; ways
   ends: "2027-01-01T07:00:00Z", // the section hides itself after 11:59 PM Dec 31 in Rapid City (MST)
   // Latest progress graphic, shown under the drive card. Replace image + label for each update.
   progress: {
-    label: "Update as of 12/22",
-    image: "/img/fill-me-up-progress-2026-12-22.webp",
-    alt: "Fill Me Up Before You Go-Go progress update: $115 raised, 23% of the $500 goal, $385 to go. 116 of 250 pantry items collected, 134 to go, just 9 more items to reach halfway. Donate through December 31.",
+    label: "Updated as of Dec 28",
+    image: "/img/fill-me-up-progress-2026-12-28.webp",
+    alt: "Fill Me Up Before You Go-Go progress update: $145 of $500 in monetary donations (29% of goal, $355 to go). 136 of 250 pantry items collected (54% of goal, 114 to go). Over halfway to the pantry item goal! Donate at The Jukebox or online. Last day to donate: December 31.",
   },
 };
