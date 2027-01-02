@@ -24,6 +24,7 @@ export default function Footer() {
               <li><Link href="/menu" className="hover:text-yellow">Full menu</Link></li>
               <li><Link href="/events" className="hover:text-yellow">Event pricing</Link></li>
               <li><Link href="/hidden-hits" className="hover:text-yellow">Hidden Hits treasure hunt</Link></li>
+              <li><Link href="/lean-on-me" className="hover:text-yellow">Lean on Me: giving back</Link></li>
               <li><Link href="/store" className="hover:text-yellow">Merch store</Link></li>
             </ul>
           </div>

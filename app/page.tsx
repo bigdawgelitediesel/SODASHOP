@@ -55,6 +55,7 @@ export default function Home() {
             <Link href="/events" className="btn btn-white">Book an Event</Link>
             <Link href="/hidden-hits" className="btn btn-teal">Hidden Hits</Link>
             <Link href="/menu#seasonal" className="btn bg-cream text-red">❄️ Winter Seasonal</Link>
+            <Link href="/lean-on-me" className="btn bg-cream text-teal-2">❤️ Lean on Me</Link>
           </div>
         </div>
       </section>

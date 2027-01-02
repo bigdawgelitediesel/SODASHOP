@@ -8,7 +8,7 @@ This repo is the website for The Jukebox Soda Shop, a family-owned mobile dirty-
 ## Where things live
 
 - `lib/data.ts` is the single source of truth for ALL content: drinks, prices, add-ins, Backstage Pass, Sweet Treats, the seasonal menu, event packages, tour dates, store products, phone, email, socials. Most requests ("change a price", "add a drink", "update this week's tour dates") are edits to this file only.
-- `app/<route>/page.tsx` are the pages: `/` (home), `/menu`, `/tour`, `/events`, `/hidden-hits`, `/store`, `/about`, `/contact`.
+- `app/<route>/page.tsx` are the pages: `/` (home), `/menu`, `/tour`, `/events`, `/hidden-hits`, `/store`, `/about`, `/contact`, `/lean-on-me`.
 - `components/` holds Nav, Footer, Socials, ContactForm, and shared UI (PageHero, MenuCard, DrinkRow).
 - `app/globals.css` has the color tokens and the retro `.card` / `.btn` / `.pill` styles. Keep custom classes inside `@layer components` so Tailwind utilities can override them.
 - `public/img` has the logo (`logo-clear.webp` transparent for light backgrounds, `logo-sticker.webp` white-backed for dark), trailer photos, and product photos. `public/menus` has the original printable menu PNGs.
@@ -23,6 +23,8 @@ This repo is the website for The Jukebox Soda Shop, a family-owned mobile dirty-
 **Pop-up announcements:** edit the `announcements` list in `lib/data.ts` (each has title, lines, link, optional `starts` and `expires` as ISO times; Rapid City is UTC-6 in summer, UTC-7 in winter). Several can be scheduled; `components/Announcement.tsx` shows the first one whose window includes now, on every visit and reload. Use an empty list for no pop-ups, and remove expired entries.
 
 **Charity drive:** edit `charityDrive` in `lib/data.ts` (title, partner, blurb, donation link, button text, image, `endsLabel`, `ends` as an ISO time, and `progress` for the latest progress graphic: drop the new image in `public/img/` with a dated name and update its label and alt text). The section hides itself in the browser after `ends`; set it to `null` to remove it for good.
+
+**Lean on Me initiatives:** add to `leanOnMeInitiatives` in `lib/data.ts` (newest first; `status` "active" or "completed", optional `results`, image in `public/img/`). `/lean-on-me` lists current and past ones; the home page has a button to it.
 
 **Change prices:** `pricing`, `kidsPrice`, `caffeineShot`, `syrupAddIns.price`, `extraAddIns.price`, `eventTiers`, `eventAddOns`, `eventTerms`.
 

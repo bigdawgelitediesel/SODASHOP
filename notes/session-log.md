@@ -156,3 +156,4 @@ Open items for Jacob:
 - Drive progress graphic updated: "Update as of 12/22" ($115 of $500, 116 of 250 items).
 - Tour updated to Dec 28 to Jan 3 (Oyate Tue, Founders Wed/Thu/Sat, off New Year's Day, Hidden Hits with Seeds 4 Light Sun) with the new poster; New Year's Eve card notes the drive's last day. Cleared expired pop-ups.
 - Drive progress graphic updated: "Updated as of Dec 28" ($145 of $500, 136 of 250 items).
+- New /lean-on-me page for Lean on Me initiatives (logo, intro, current and past initiatives from `leanOnMeInitiatives`), starting with the Fill Me Up Before You Go-Go final totals ($150, 158 items). Added a "❤️ Lean on Me" button in the home hero, a footer link, and a sitemap entry.

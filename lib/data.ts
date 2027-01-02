@@ -330,3 +330,32 @@ export const charityDrive: { title: string; partner: string; blurb: string; ways
     alt: "Fill Me Up Before You Go-Go progress update: $145 of $500 in monetary donations (29% of goal, $355 to go). 136 of 250 pantry items collected (54% of goal, 114 to go). Over halfway to the pantry item goal! Donate at The Jukebox or online. Last day to donate: December 31.",
   },
 };
+
+// Lean on Me: the heart behind The Jukebox Soda Shop. Community initiatives shown on /lean-on-me,
+// newest first. While a drive is running, `charityDrive` above also shows it on the home page.
+export type Initiative = {
+  title: string;
+  partner: string;
+  dates: string;
+  status: "active" | "completed";
+  summary: string;
+  results?: { value: string; label: string }[];
+  image: string;
+  imageAlt: string;
+};
+
+export const leanOnMeInitiatives: Initiative[] = [
+  {
+    title: "Fill Me Up Before You Go\u2011Go",
+    partner: "Rapid City Area Schools",
+    dates: "December 2026",
+    status: "completed",
+    summary: "Our December food and fund drive for the Rapid City Area Schools food pantry program. Customers brought pantry items to the trailer, gave at the window, and donated online.",
+    results: [
+      { value: "$150", label: "raised" },
+      { value: "158", label: "pantry items collected" },
+    ],
+    image: "/img/fill-me-up-final-totals.webp",
+    imageAlt: "Fill Me Up Before You Go-Go final totals: $150 raised and 158 pantry items collected, benefiting the Rapid City Area Schools food pantry program. Thank you for helping us make a difference!",
+  },
+];
